@@ -6,5 +6,4 @@ Controls:
 W A S D
 
 Run:
-gcc snake.c -o snake
-./snake
+gcc snake.c -o snake && ./snake
